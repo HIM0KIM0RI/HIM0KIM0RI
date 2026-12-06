@@ -18,4 +18,4 @@ SIGN MY ATABOOK I GUESS: https://him0kim0ri.atabook.org
 [☆](https://pluralkit.xyz/f/sictc?l=pk)
 
 ![canto 9 experience](https://i.imgur.com/9dXG6cr.png)
-![hey, its me, its verity](https://file.garden/Zdo7L-gxzVCR--Zn/new.gif)
+![hey, its me, its verity](https://camo.githubusercontent.com/d6b11ea391589568ce12b59592998fd6b9a1bb11ad311431a3eea25e03a06b6b/68747470733a2f2f66696c652e67617264656e2f5a646f374c2d67787a5643522d2d5a6e2f6c6f62636f72706974792d657a6769662e636f6d2d726573697a652e676966)
